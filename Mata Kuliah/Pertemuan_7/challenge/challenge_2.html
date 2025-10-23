@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form HTML</title>
+    <style>
+        legend {
+            font-weight: bold;
+            font-size: 30px;
+        }
+        .field label {
+            display: inline-block;
+            width: 120px;
+            margin-bottom: 10px;
+        }
+        fieldset {
+            width: 400px;
+        }
+        #submit {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <fieldset>
+    <legend>Personal Details</legend>
+    <form name="myForm" action="data_base.php" method="post">
+        <div class="field">
+            <label for="username">Username</label>
+            <input type="text" name="username" id="username" placeholder="username">
+        </div>
+        <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" name="email" id="email" placeholder="xxxx@gmail.com">
+        </div>
+        <div class="field">
+            <label for="password">password</label>
+            <input type="password" name="password" id="password" placeholder="pass****">
+        </div>
+        <div class="field">
+            <label for="umur">UMUR</label>
+            <input type="date" name="umur" id="umur">
+        </div>
+        <div class="field">
+            <label for="address">Street address</label>
+            <textarea name="address" id="address" rows="5" cols="30" placeholder="Masukkan alamat..."></textarea>
+        </div>
+        <div class="field">
+            <label for="state">State</label>
+            <select name="state">
+                <option value="-1">&nbsp;-- [ choose your state ] --</option>
+                <option value="1">Australian Capital Territory</option>
+                <option value="2">Queendsland</option>
+                <option value="3">Victoria</option>
+                <option value="4">New shout weles</option>
+                <option value="5">Tasmania</option>
+                <option value="6">South Australia</option>
+                <option value="7">Western Australia</option>
+                <option value="8">Nothern Territory</option>
+            </select>
+        </div>
+        <div class="field">
+            <input type="hidden" name="country" value="Indonesia">
+        </div>
+        <div class="field">
+            <label for="sex">Gender</label>
+            <input type="radio" name="sex" value="male">Male
+            <input type="radio" name="sex" value="famale">Famale
+        </div>
+        <div class="field">
+            <label for="vegetarian">Vegetarian?</label>
+            <input type="checkbox" name="vegetarian" id="vegetarian">
+        </div>
+        <div class="field" id="submit">
+            <input type="submit" value="submit" name="submit" >
+            <input type="reset" value="reset" name="reset">
+        </div>
+    </form>
+    </fieldset>
+</body>
+</html>
